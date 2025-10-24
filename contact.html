@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: linear-gradient(to bottom right,#ff2e2e, #ff8c8c);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .nav {
+            display: flex;
+            gap: 5%;
+            justify-content: center;
+            align-items: center;
+            gap: 5vw; /* reduced gap for better balance */
+        }
+        td {
+            border-radius: 70%;
+            height: 12vh;
+            width: 12vw;
+            background: linear-gradient(to bottom, #ff2e2e 30%, #ff9494);
+            color: white;
+            text-align: center;
+            font-size: larger;
+            font-weight: bold;
+            font-family: serif;
+        }
+        td:hover {
+            background: linear-gradient(to bottom, #c00000 30%, #ff9494);
+        }
+        table {
+            margin: 0 auto;
+            margin-top: 3vh;
+            margin-bottom: 5vh;
+        }
+        .contact {
+            display: flex;
+            gap: 5%;
+        }
+        .contact img {
+            height: 425px;
+            width: 508px;
+            margin-left: 5vw;
+            margin-top: 5vh;
+
+        }
+        .contact h1 {
+            color: white;
+            font-family: serif;
+            font-size: 40px;
+        }
+        fieldset {
+            width: 50vw;
+            height: 100vh;
+            border: 1px solid white;
+            display: flex;
+            flex-direction: column;
+        }
+        input {
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            border-bottom: 1px solid white;
+            background: none;
+            width: 70%;
+            height: 5%;
+            margin-left: 5vw;
+            margin-top: 5vh;
+        }
+        input::placeholder {
+            color: white;
+            font-size: large;
+            padding: 1%;
+        }
+        input[type="text"] {
+            color: white;
+        }
+        input[type="email"] {
+            color: white;
+        }
+        button {
+            border-radius: 70%;
+            height: 12vh;
+            width: 12vw;
+            background: linear-gradient(to bottom, #ff2e2e 30%, #ff9494);
+            color: white;
+            text-align: center;
+            font-size: larger;
+            font-weight: bold;
+            font-family: serif;
+            margin: 0 auto;
+            border: none;
+            margin-top: 3vh;
+        }
+        button:hover {
+            background: linear-gradient(to bottom, #c00000 30%, #ff9494);
+            cursor: pointer;
+        }
+        .social {
+            display: flex;
+            margin-left: 9vw;
+        }
+        .social img {
+            height: 50px;
+            width: 50px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        table:hover {
+            transform: scale(1.05);
+        }
+        .signout {
+    border-radius: 70%;
+    height: 12vh;
+    width: 12vw;
+    background: linear-gradient(to bottom, #ff2e2e 30%, #ff9494);
+    color: white;
+    text-align: center;
+    font-size: larger;
+    font-weight: bold;
+    font-family: serif;
+    cursor: pointer;
+    border: none;
+    margin: 0 auto; /* centers the button inside the table cell */
+}
+
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <table>
+            <td><a href="home.html">HOME</a></td>
+        </table>
+        <table>
+            <td><a href="about.html">ABOUT US</a></td>
+        </table>
+        <table>
+            <td><a href="contact.html">CONTACT</a></td>
+        </table>
+        <table>
+            <td><a href="login.html">SIGN OUT</a></td>
+        </table>
+    </div>
+    <div class="contact">
+        <img src="call.png" alt="">
+        <div class="field">
+            <h1>CONTACT US</h1>
+            <fieldset>
+                <input type="text" placeholder="full name">
+                <input type="email" placeholder="email">
+                <input type="text" placeholder="message">
+                <button>CONTACT US</button>
+                <div class="social">
+                    <img src="fb.png" alt="">
+                    <img src="ig.png" alt="">
+                    <img src="twt.png" alt="">
+                </div>
+            </fieldset>
+        </div>    
+    </div>
+</body>
+</html>

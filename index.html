@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <style>
+        .logo {
+            display: block;
+            margin: 0 auto;
+            width: 361px;
+            height: 90px;
+            margin-top: 3vh;
+        }
+        body {
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: linear-gradient(to bottom right,#ff2e2e, #ff8c8c);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .nav {
+            display: flex;
+            gap: 5%;
+           
+        }
+        td {
+            border-radius: 70%;
+            height: 12vh;
+            width: 12vw;
+            background: linear-gradient(to bottom, #ff2e2e 30%, #ff9494);
+            color: white;
+            text-align: center;
+            font-size: larger;
+            font-weight: bold;
+            font-family: serif;
+        }
+        td:hover {
+            background: linear-gradient(to bottom, #c00000 30%, #ff9494);
+        }
+        table {
+            margin: 0 auto;
+            margin-top: 2vh; 
+            
+        }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 2vh;
+        }
+        .search-bar input {
+            width: 80vw;
+            padding: 0.5rem;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            margin-top: 2vh;
+        }
+        .search-bar button {
+            padding: 9px 15px;
+            font-size: 1rem;
+            border: none;
+            background-color: #ff2e2e;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+            margin-top: 2vh;
+        }
+        .details {
+            display: flex;
+            color: white;
+            gap: 5%;
+        }
+        .details img {
+            height: 300px;
+            margin-left: 8vw;
+            margin-top: 5vh;
+        }
+        h2 {
+            margin-top: 5vh;
+        }
+        .info {
+            display: flex;
+            flex-direction:  column;
+            text-align: justify;
+            width: 65%;
+        }
+        p {
+            line-height: 1.8;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        table:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <img class="logo" src="zoeken.png" alt="">
+    <div class="nav">
+        <table>
+            <td><a href="index.html">HOME</a></td>
+        </table>
+        <table>
+            <td><a href="login.html">ABOUT US</a></td>
+        </table>
+        <table>
+            <td><a href="login.html">CONTACT</a></td>
+        </table>
+        <table>
+            <td><a href="login.html">LOG IN</a></td>
+        </table>
+    </div>
+    <form class="search-bar"\>
+        <input type="text" placeholder="Search..." >
+        <button type="submit">🔍</button>
+    </form>
+    <div class="details">
+        <img  src="kny.png" alt="">
+        <div class="info">
+        <H2>Demon Slayer: Kimetsu no Yaiba - The Movie: Infinity Castle</H2>
+        <p>Demon Slayer: Kimetsu no Yaiba - The Movie: Infinity Castle 
+            (Japanese: 劇場版「鬼滅の刃」無限城編, Hepburn: Gekijō-ban Kimetsu no Yaiba: Mugen Jō-hen)
+            is a 2025 Japanese animated dark fantasy action film based on the "Infinity Castle" arc 
+            of the 2016-20 manga series Demon Slayer: Kimetsu no Yaiba by Koyoharu Gotouge. 
+            It is a direct sequel to the fourth season of the anime television series as well 
+            as the manga fourth, fifth, and sixth adaptations, following the film Mugen Train
+            (2020) and the feature-length compilationsTo the Swordsmith Village (2023) and
+            To the Hashira Training (2024). It is directed by Haruo Sotozaki, produced by
+            Ufotable, and written by the studio's staff members.</p>
+        </div>
+    </div>
+</body>
+</html>
